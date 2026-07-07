@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/parent-results-portal.html" }
+  ]
+}
